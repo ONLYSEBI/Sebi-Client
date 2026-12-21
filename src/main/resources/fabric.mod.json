@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "sebi-client",
+  "version": "${version}",
+  "name": "SEBI Client",
+  "description": "SEBI Client: rotes HUD, Sus Chunk Finder und mehr fuer Meteor.",
+  "environment": "client",
+  "custom": { "meteor-client:color": "255,40,40" },
+  "entrypoints": { "meteor": ["com.example.sus.SusAddon"] },
+  "depends": { "java": ">=21", "minecraft": ["${mc_version}"], "meteor-client": "*" }
+}
