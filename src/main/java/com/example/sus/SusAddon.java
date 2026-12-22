@@ -1,8 +1,6 @@
 package com.example.sus;
 
-import com.example.sus.modules.PlayerAlarm;
-import com.example.sus.modules.SpawnerStashFinder;
-import com.example.sus.modules.SusChunkFinder;
+import com.example.sus.modules.*;
 import com.example.sus.hud.SebiHud;
 import meteordevelopment.meteorclient.addons.MeteorAddon;
 import meteordevelopment.meteorclient.systems.hud.Hud;
@@ -17,6 +15,10 @@ public class SusAddon extends MeteorAddon {
         Modules.get().add(new SusChunkFinder());
         Modules.get().add(new SpawnerStashFinder());
         Modules.get().add(new PlayerAlarm());
+        Modules.get().add(new OneByOneHoles());
+        Modules.get().add(new BeehiveESP());
+        Modules.get().add(new BlockNotifier());
+        Modules.get().add(new DrownedTridentESP());
         Hud.get().register(SebiHud.INFO);
     }
 
